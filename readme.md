@@ -5,6 +5,10 @@ Student ID: 031240276
 DATE 21/NOV/2025
 WOU
 
+
+A menu-driven C program for managing student records and attendance. Features include adding/removing students, marking daily attendance, generating reports, and saving/loading data. Cross-platform support for Windows and macOS. Developed and tested using Visual Studio Code.
+
+
  * Description: A menu-driven C program to manage student records and attendance.
  * Features include adding/removing students, marking daily attendance,
  * generating reports, and file persistence (saving/loading).
